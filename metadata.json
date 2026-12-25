@@ -1,0 +1,6 @@
+{
+  "name": "AN Electric & Hardware",
+  "description": "Complete A-to-Z Electric & Hardware shop management system with product inventory, POS billing, sales invoices, purchases, customers & dues, expenses, accounting, warranty center, barcode/QR generator, reports, and smart business AI in Bengali and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
